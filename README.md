@@ -65,7 +65,7 @@ Also: RabbitMQ · Kong API Gateway · MQTT · Auth0 · REST APIs · Framer Motio
 
 - 🥇 **Top 10, ML Opsidian: Genesis Hackathon** (IEEE Student Branch of UCSC, June 2026) with Team Tensor Titans
 - 🏑 **Captain, 1st Runner-Up**: University of Colombo Freshers' Hockey (Men's), 2024
-- 🤝 **Finance Team Member**: Rotaract Club of UCSC (2026) · ReidXtreme 4.0 Hackathon (2024)
+- 🤝 **Finance Team Member**: Rotaract Club of UCSC (2026) · ReidXtreme 4.0 Hackathon (2025)
 
 ---
 
